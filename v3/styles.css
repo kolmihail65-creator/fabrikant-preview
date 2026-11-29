@@ -85,7 +85,7 @@ ul,ol{padding:0;list-style:none}
 .calc{padding-block:var(--sec) 0;align-items:stretch}
 .calc__plate{grid-column:1/7;align-self:start;position:sticky;top:24px;background:var(--surface);aspect-ratio:1;display:grid;place-items:center;margin:0}
 .calc__plate svg{width:82%;height:82%;overflow:visible}
-.calc__plate figcaption{position:absolute;left:24px;bottom:20px;font-size:var(--step-small);color:var(--muted)}
+.calc__plate figcaption{display:none}
 .sk-frame{fill:#fff;stroke:var(--ink);stroke-width:2.2;vector-effect:non-scaling-stroke}
 .sk-sash{fill:#d9e1ee;stroke:var(--ink);stroke-width:1.6;vector-effect:non-scaling-stroke}
 .sk-open{fill:none;stroke:var(--accent);stroke-width:1.4;stroke-dasharray:6 5;vector-effect:non-scaling-stroke}
@@ -145,6 +145,17 @@ input[type=range]{width:100%;accent-color:var(--accent);height:32px;cursor:point
 .works .gap{margin-top:clamp(80px,9vw,150px)}
 .remark{grid-column:2/7;align-self:center;font-size:var(--step-lead);line-height:1.25;font-weight:500;max-width:22ch}
 .remark span{display:block}
+@media (min-width:761px){
+  .works .gap{margin-top:clamp(48px,5vw,88px)}
+  .works .r1a{grid-column:1/8}
+  .works .r1b{grid-column:8/13;margin-top:clamp(40px,5vw,96px)}
+  .works .r2t{grid-column:1/5;max-width:none}
+  .works .r2p{grid-column:5/13}
+  .works .r3a{grid-column:1/6}
+  .works .r3b{grid-column:6/13;align-self:end}
+  .works .r4a{grid-column:2/6}
+  .works .r4b{grid-column:6/13;align-self:center}
+}
 
 /* ---------- что делаем: колонки имён ---------- */
 .what{background:var(--surface);padding-block:clamp(120px,20vh,220px)}
