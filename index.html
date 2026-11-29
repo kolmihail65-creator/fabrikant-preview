@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фабрикант-С — окна и балконы под ключ в Самаре</title>
+<meta name="description" content="Пластиковые и алюминиевые окна, балконы, перегородки и ЛСК от производителя в Самаре. Окно под ключ от 17 000 ₽, замер бесплатно.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Фабрикант-С","legalName":"ООО «ФАБРИКАНТ-С»","taxID":"6312152264",
+ "telephone":"+7 903 301-11-65","address":{"@type":"PostalAddress","streetAddress":"ул. Гагарина, 69","addressLocality":"Самара","addressCountry":"RU"},
+ "priceRange":"от 17 000 ₽","areaServed":"Самара и Самарская область"}
+</script>
+<style>
+:root{
+  --bg:#dedad3; --paper:#e8e7e4; --surface:#d3cec6; --ink:#0a0a0a; --muted:#57534d; --accent:#256f82; --accent-ink:#fff;
+  --step-small:clamp(.8125rem,.79rem + .1vw,.875rem);
+  --step-body:clamp(1.0625rem,1.02rem + .25vw,1.25rem);
+  --step-lead:clamp(1.25rem,1.1rem + .7vw,1.625rem);
+  --step-head:clamp(2rem,1.3rem + 3.2vw,4rem);
+  --step-display:clamp(2.75rem,1rem + 6vw,6rem);
+  --m:12px; --pad:clamp(20px,3.9vw,56px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Literata,Georgia,serif;font-size:var(--step-body);line-height:1.6;font-optical-sizing:auto}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:500;letter-spacing:-.02em;line-height:1.05;margin:0}
+p{margin:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--accent);color:var(--accent-ink);
+  text-decoration:none;font-weight:500;font-size:var(--step-body);border:0;cursor:pointer;transition:transform .18s var(--ease),background-color .18s}
+.btn:hover{background:#1c5a6a}.btn:active{transform:translateY(1px) scale(.99)}
+.small{font-size:var(--step-small)}
+.muted{color:var(--muted)}
+.num{font-variant-numeric:tabular-nums lining-nums}
+
+/* ---------- сцена: колонка + неподвижное фото ---------- */
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:var(--m);padding:var(--m)}
+.reading{min-width:0;display:flex;flex-direction:column;gap:var(--m)}
+.photo{position:sticky;top:var(--m);height:calc(100svh - 2*var(--m));overflow:hidden;background:var(--surface)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease;transform:scale(1.04)}
+.photo img.on{opacity:1;animation:drift 14s ease-out both}
+@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1.0)}}
+.photo .cap{position:absolute;left:0;bottom:0;background:var(--ink);color:var(--paper);font-size:var(--step-small);padding:10px 16px;max-width:80%}
+
+/* ---------- первый экран: карточка ---------- */
+.card{background:var(--paper);min-height:calc(100svh - 2*var(--m));display:flex;flex-direction:column}
+.band{display:flex;height:56px;overflow:hidden}
+.band i{flex:0 0 28px;background:var(--ink)}
+.band i:nth-child(2n){background:var(--paper)}
+.card .inner{flex:1;display:flex;flex-direction:column;justify-content:center;padding:48px var(--pad)}
+.mark{display:flex;align-items:baseline;gap:14px;margin-bottom:40px}
+.mark b{font-size:var(--step-lead);font-weight:600;letter-spacing:-.01em}
+.card h1{font-size:var(--step-head)}
+.card .lede{margin:24px 0 32px;max-width:38ch}
+.card .meta{display:flex;flex-wrap:wrap;gap:12px 28px;padding:0 var(--pad) 28px;font-size:var(--step-small)}
+.card .meta a{text-decoration:none;font-size:var(--step-body)}
+.card .meta a:hover{text-decoration:underline;text-underline-offset:4px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:28px;color:var(--muted);font-size:var(--step-small)}
+
+/* ---------- витрина: цена под ключ ---------- */
+.block{background:var(--paper);padding:72px var(--pad)}
+.block h2{font-size:var(--step-head);max-width:14ch}
+.plate{background:var(--bg);aspect-ratio:1/1;display:grid;place-items:center;margin:0 0 28px}
+.plate svg{width:86%;height:86%}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:28px}
+.tabs button{font:inherit;font-size:var(--step-body);background:var(--surface);color:var(--ink);border:0;min-height:48px;padding:0 18px;cursor:pointer;transition:background-color .18s,transform .18s var(--ease)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.tabs button:hover{transform:translateY(-1px)}
+.offer{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.offer .price{font-size:var(--step-head);font-weight:500;letter-spacing:-.02em}
+.incl{margin:20px 0 32px;max-width:46ch}
+.cells{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.cells a{display:flex;align-items:center;min-height:72px;padding:0 22px;text-decoration:none;font-weight:500;transition:transform .18s var(--ease),background-color .18s}
+.cells a:first-child{background:var(--ink);color:var(--paper)}
+.cells a:last-child{background:var(--surface)}
+.cells a:hover{transform:translateY(-2px)}
+
+/* ---------- цены: большое слово + полосы ---------- */
+.prices{container-type:inline-size}
+.block .giant{font-size:var(--step-display);font-size:min(34cqw,14rem);max-width:none;line-height:.8;letter-spacing:-.04em;margin:0 0 24px;font-weight:600}
+details{background:var(--surface);margin-bottom:6px}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 18px;cursor:pointer;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:var(--step-lead);transition:transform .2s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details ul{list-style:none;margin:0;padding:4px 18px 20px}
+details li{display:flex;justify-content:space-between;gap:16px;padding:7px 0}
+details li span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:500}
+details p{padding:0 18px 20px;color:var(--muted)}
+
+/* ---------- работы: ведомость ---------- */
+.ledger{list-style:none;margin:32px 0 0;padding:0}
+.ledger li{display:grid;grid-template-columns:1.15fr 1fr 8.5em;gap:12px;align-items:center;min-height:52px;cursor:pointer;transition:color .15s}
+.ledger li span:nth-of-type(2){color:var(--muted);font-size:var(--step-small)}
+.ledger li span:last-of-type{font-size:var(--step-small);color:var(--muted)}
+.ledger:hover li{color:var(--muted)}
+.ledger li:hover,.ledger li:focus,.ledger li.cur{color:var(--ink)}
+.ledger li.cur span:first-child{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.ledger img{display:none}
+
+/* ---------- два поля: дом и предприятия ---------- */
+.fields{display:grid;grid-template-columns:5fr 7fr;min-height:84svh;margin-top:140px}
+.field{padding:40px var(--pad) 48px;display:flex;flex-direction:column}
+.field h2{font-size:var(--step-head)}
+.field .who{margin-top:16px;max-width:30ch;font-size:var(--step-lead);line-height:1.35}
+.field .what{margin-top:28px;max-width:46ch}
+.field .bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding-top:40px}
+.field .big{font-size:var(--step-display);line-height:1;letter-spacing:-.03em;font-weight:500}
+.field .big small{font-size:var(--step-body);letter-spacing:0;margin-left:10px;font-weight:400}
+.f-biz{background:var(--ink);color:var(--paper)}
+.f-biz .btn{background:var(--paper);color:var(--ink)}
+.f-home{background:var(--surface)}
+
+/* ---------- кому делали ---------- */
+.proof{display:grid;grid-template-columns:3fr 9fr;gap:32px;padding:140px var(--pad)}
+.proof h2{font-size:var(--step-head)}
+.proof .cols{columns:3;column-gap:32px;font-size:var(--step-lead);line-height:1.5}
+.proof .cols p{break-inside:avoid;margin-bottom:28px}
+.proof .cols span{display:block}
+.proof .cols span:first-child{color:var(--muted)}
+
+/* ---------- как работаем: квитанция ---------- */
+.trip{background:var(--accent);color:var(--accent-ink);display:grid;grid-template-columns:5fr 1fr 5fr 1fr;padding:120px var(--pad)}
+.trip .intro{grid-column:1}
+.trip h2{font-size:var(--step-head);max-width:10ch}
+.trip .intro p{margin-top:24px;max-width:30ch}
+.slip{grid-column:3;background:var(--paper);color:var(--ink);padding:36px 32px 64px;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),95% 100%,90% calc(100% - 14px),85% 100%,80% calc(100% - 14px),75% 100%,70% calc(100% - 14px),65% 100%,60% calc(100% - 14px),55% 100%,50% calc(100% - 14px),45% 100%,40% calc(100% - 14px),35% 100%,30% calc(100% - 14px),25% 100%,20% calc(100% - 14px),15% 100%,10% calc(100% - 14px),5% 100%,0 calc(100% - 14px));font-variant-numeric:tabular-nums}
+.slip h3{font-size:var(--step-body);font-weight:600;margin:28px 0 8px;letter-spacing:0}
+.slip h3:first-child{margin-top:0}
+.slip .row{display:flex;align-items:baseline;gap:8px;padding:5px 0}
+.slip .row .dots{flex:1;border-bottom:4px dotted #8d8983;transform:translateY(-5px)}
+.slip .total{display:flex;justify-content:space-between;background:var(--ink);color:var(--paper);min-height:48px;align-items:center;padding:0 14px;margin-top:28px;font-weight:500}
+
+/* ---------- письмо ---------- */
+.letter{display:grid;grid-template-columns:4fr 8fr;padding:120px var(--pad) 60px}
+.letter .text{grid-column:2;max-width:38ch}
+.letter .open{font-size:var(--step-lead);font-weight:500;line-height:1.3;margin-bottom:24px}
+.letter .text p+p{margin-top:20px}
+.letter .sign{margin-top:40px;font-size:var(--step-small);color:var(--muted)}
+.letter .sign b{display:block;color:var(--ink);font-size:var(--step-body);font-weight:500}
+
+/* ---------- вопросы ---------- */
+.faq{background:var(--surface);display:grid;grid-template-columns:5fr 1fr 6fr;padding:0 var(--pad);margin-top:60px}
+.faq .q{grid-column:1;padding:96px 0}
+.faq h2{font-size:var(--step-head);max-width:11ch}
+.faq .facts2{margin:28px 0 32px}
+.faq .facts2 p{padding:3px 0}
+.faq details{background:transparent;margin:0}
+.faq summary{padding:0;min-height:64px;font-size:var(--step-body)}
+.faq details p{padding:0 0 20px;color:var(--ink)}
+.faq .go{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-top:32px}
+.faq .pics{grid-column:3;position:relative;margin-top:-60px;padding-bottom:80px}
+.faq .pics .tall{width:100%;aspect-ratio:3/4;object-fit:cover}
+.faq .pics .sq{position:absolute;width:36%;aspect-ratio:1/1;object-fit:cover;left:-40px;bottom:40px;border:12px solid var(--surface)}
+
+/* ---------- адрес строками ---------- */
+.addr ul{list-style:none;margin:0;padding:0}
+.addr li > a,.addr li > div{display:flex;align-items:flex-end;min-height:150px;padding:0 var(--pad) 22px;font-size:var(--step-display);line-height:1;letter-spacing:-.03em;text-decoration:none}
+.addr li:nth-child(2n) > *{background:var(--surface)}
+.addr{margin-top:120px}
+.addr a:hover{color:var(--accent)}
+.addr .hi{background:var(--accent);color:var(--accent-ink);justify-content:space-between}
+.addr .hi:hover{color:var(--accent-ink);background:#1c5a6a}
+.addr .arrow{display:inline-grid;place-items:center;width:.9em;height:.9em;background:var(--paper);color:var(--ink);font-size:.8em;transition:transform .2s var(--ease)}
+.addr .hi:hover .arrow{transform:translateX(6px)}
+.addr .sm{font-size:var(--step-lead);letter-spacing:0;color:var(--muted);margin-left:16px;align-self:flex-end;padding-bottom:6px}
+
+.foot{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:baseline;padding:30svh var(--pad) 30px;font-size:var(--step-small);color:var(--muted)}
+.foot nav{display:flex;gap:24px}
+.foot nav a{color:var(--ink);text-decoration:none}
+.foot .r{text-align:right}
+
+/* ---------- появление ---------- */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.photo img{transition:none;animation:none!important;transform:none}}
+
+/* ---------- телефон ---------- */
+@media (max-width:860px){
+  .stage{display:flex;flex-direction:column}
+  .photo{order:-1;position:relative;top:0;height:34svh}
+  .card{min-height:0;margin-top:-24px;position:relative;margin-left:var(--m);margin-right:var(--m)}
+  .reading{gap:var(--m)}
+  .band{height:40px}
+  .mark{margin-bottom:16px}
+  .card .inner{padding:28px 22px}
+  .card .lede{margin:16px 0 24px}
+  .block{padding:56px 22px}
+  .cells{grid-template-columns:1fr}
+  .cells a{min-height:60px}
+  .ledger li{grid-template-columns:1fr auto;min-height:52px}
+  .ledger li span:nth-of-type(1){grid-column:1}
+  .ledger li span:nth-of-type(2){grid-column:1/-1;margin-top:-10px;padding-bottom:8px}
+  .ledger li span:last-of-type{display:none}
+  .ledger li:nth-child(-n+3) img{display:block;grid-column:1/-1;grid-row:0;order:-1;width:100%;aspect-ratio:16/10;object-fit:cover;margin:12px 0 4px}
+  .fields{grid-template-columns:1fr;margin-top:80px}
+  .f-home{order:-1}
+  .field{min-height:70svh;padding:28px 20px}
+  .field .bottom .btn{width:100%}
+  .proof{grid-template-columns:1fr;padding:96px 20px}
+  .proof .cols{columns:2;column-gap:20px;font-size:var(--step-body)}
+  .trip{grid-template-columns:1fr;padding:88px 16px;gap:40px}
+  .slip{grid-column:1;padding:28px 20px 56px}
+  .letter{grid-template-columns:1fr;padding:96px 20px}
+  .letter .text{grid-column:1}
+  .faq{grid-template-columns:1fr;padding:0 20px}
+  .faq .pics{grid-column:1;grid-row:1;margin-top:0;padding:20px 0 0}
+  .faq .pics .tall{aspect-ratio:4/5}
+  .faq .pics .sq{left:auto;right:-8px;bottom:-24px;width:38%}
+  .faq .q{padding:64px 0}
+  .faq .go .btn{width:100%}
+  .addr ul{list-style:none;margin:0;padding:0}
+.addr li > a,.addr li > div{min-height:84px;padding:0 16px 14px;font-size:9.6vw}
+  .addr .sm{display:none}
+  .foot{grid-template-columns:1fr;padding:20svh 16px 24px;gap:8px}
+  .foot nav{flex-wrap:wrap;gap:8px 20px}
+  .foot .r{text-align:left}
+}
+
+.zag{background:#ffe45c;color:#0a0a0a;outline:2px dashed #8a6d00;outline-offset:1px;padding:0 4px}
+.topnav{display:flex;flex-wrap:wrap;gap:8px 22px;background:var(--ink);color:var(--paper);padding:14px var(--pad);font-size:var(--step-small)}
+.topnav a{text-decoration:none}.topnav a[aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.block h1{font-size:clamp(1.75rem,1rem + 2.4vw,3.4rem);max-width:18ch;hyphens:auto;overflow-wrap:break-word}
+.steps{margin:0;padding-left:1.4em}.steps li{padding:6px 0}
+.block .lede{margin:24px 0 32px;max-width:40ch}
+.block h2.sub{font-size:var(--step-lead);max-width:none;margin:0 0 16px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--surface)}
+.rows li span:last-child{white-space:nowrap;font-weight:500;font-variant-numeric:tabular-nums}
+.note{margin-top:20px;color:var(--muted);font-size:var(--step-small)}
+@media (max-width:860px){.rows li{flex-wrap:wrap;gap:2px 16px}.topnav{padding:12px 16px}}
+</style>
+</head>
+<body><div style="background:#ffe45c;color:#111;font:15px/1.45 system-ui,sans-serif;padding:10px 16px;text-align:center">Черновик нового сайта для согласования. Жёлтым отмечено то, что нужно подтвердить.</div>
+<div class="stage">
+  <div class="reading">
+    <header class="card" id="top" data-photo="0">
+      <div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="inner">
+        <div class="mark rv"><b>Фабрикант-С</b></div>
+        <h1 class="rv">Окна под ключ<br>от&nbsp;17&nbsp;000&nbsp;₽</h1>
+        <p class="lede rv">Окна, балконы и перегородки своего производства в Самаре. Замер бесплатно, изготовление за 4 дня, доставка и откосы уже в цене.</p>
+        <div class="rv"><a class="btn wa" href="https://wa.me/79033011165?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BC%D0%B5%D1%80.">Записаться на бесплатный замер</a></div>
+        <div class="facts rv"><span>4,7 в 2ГИС</span><span>Гагарина, 69</span><span>+7 903 301-11-65</span> <mark class="zag">второй номер уточняется</mark></div>
+      </div>
+      <nav class="meta" aria-label="Разделы"><a href="tseny/index.html">Цены</a><a href="osteklenie-balkonov-i-lodzhij/index.html">Балконы</a><a href="regulirovka-i-remont/index.html">Ремонт</a><a href="#raboty">Наши работы</a><a href="legkosbrasyvaemye-konstrukcii/index.html">Для предприятий</a><a href="#kontakty">Контакты</a></nav>
+    </header>
+
+    <section class="block" id="raschet" data-photo="1" aria-labelledby="h-raschet">
+      <div class="plate rv" aria-hidden="true">
+        <svg id="draw" viewBox="0 0 600 600" role="img" aria-label="Чертёж окна с размерами">
+          <g fill="none" stroke="#0a0a0a" stroke-width="10"><rect x="110" y="140" width="380" height="410"/></g>
+          <line x1="300" y1="140" x2="300" y2="550" stroke="#0a0a0a" stroke-width="8"/>
+        </svg>
+      </div>
+      <div class="tabs rv" role="tablist" aria-label="Тип окна">
+        <button role="tab" aria-selected="false" data-t="0">1 створка</button>
+        <button role="tab" aria-selected="true" data-t="1">2 створки</button>
+        <button role="tab" aria-selected="false" data-t="2">3 створки</button>
+        <button role="tab" aria-selected="false" data-t="3">Балконный блок</button>
+      </div>
+      <div class="offer rv">
+        <h2 id="h-raschet"><span id="o-name">Окно 1300 × 1400</span></h2>
+        <span class="price num" id="o-price">23 000 ₽</span>
+      </div>
+      <p class="incl rv" id="o-incl">Профиль Nordprof 58 мм, <mark class="zag">двухкамерный стеклопакет 32 мм — подтвердите</mark>, поворотно-откидная фурнитура Vorne с микропроветриванием. В цене: замер, доставка, подъём на этаж, демонтаж старого окна, монтаж, откосы 250 мм, подоконник 300 мм, отлив 150 мм и москитная сетка.</p>
+      <div class="cells rv">
+        <a class="wa" id="o-wa" href="https://wa.me/79033011165">Хочу такое окно: записаться на замер</a>
+        <a href="tel:+79033011165">Позвонить</a>
+      </div>
+    </section>
+
+    <section class="block prices" id="ceny" data-photo="2" aria-labelledby="h-ceny">
+      <h2 class="giant rv" id="h-ceny">Цены</h2>
+      <details open class="rv"><summary>Окна под ключ</summary>
+        <ul><li><span>Одностворчатое 700 × 1400</span><span>17 000 ₽</span></li><li><span>Двустворчатое 1300 × 1400</span><span>23 000 ₽</span></li><li><span>Трёхстворчатое 2100 × 1400</span><span>28 000 ₽</span></li><li><span>Балконный блок: дверь и окно</span><span>33 000 ₽</span></li></ul></details>
+      <details class="rv"><summary>Балконы и лоджии</summary>
+        <ul><li><span>Тёплое остекление ПВХ под ключ</span><span>от 38 000 ₽</span></li><li><span>Холодное алюминиевое, раздвижное</span><span>от 6 300 ₽/м²</span></li></ul></details>
+      <details class="rv"><summary>Регулировка и утепление к зиме</summary>
+        <ul><li><span>Регулировка створки</span><span>300 ₽</span></li><li><span>Регулировка с расстеклением</span><span>от 600 ₽</span></li><li><span>Замена уплотнителя</span><span>от 80 ₽/п. м</span></li><li><span>Обслуживание створки целиком</span><span>1 500 ₽</span></li><li><span>Замена стеклопакета</span><span>от 3 000 ₽</span></li><li><span>Замена подоконника</span><span>от 1 000 ₽/м²</span></li></ul></details>
+      <details class="rv"><summary>Перегородки и алюминий</summary>
+        <p>Офисные и цеховые перегородки, алюминиевые двери и витражи. Считаем по эскизу или после замера.</p></details>
+      <details class="rv"><summary>Загородные дома и дачи</summary>
+        <p>Окна для бруса и газобетона, остекление веранд и террас, арочные и нестандартные формы. Цену считаем после замера.</p></details>
+      <details class="rv"><summary>ЛСК для предприятий, с НДС</summary>
+        <ul><li><span>ЛСК из ПВХ-профиля</span><span>7 350 ₽/м²</span></li><li><span>ЛСК из алюминия</span><span>11 500 ₽/м²</span></li><li><span>Монтаж</span><span>7 530 ₽/м²</span></li><li><span>Проектирование</span><span>35 750 ₽</span></li></ul></details>
+    </section>
+
+    <section class="block" id="raboty" data-photo="3" aria-labelledby="h-raboty">
+      <h2 class="rv" id="h-raboty">Наши работы</h2>
+      <ul class="ledger rv" id="ledger">
+        <li tabindex="0" data-img="veranda" class="cur"><img src="img/veranda.jpg" alt="Остеклённая веранда дома из бруса" width="1050" height="1400" loading="lazy"><span>Веранда дома из бруса</span><span>тёплое остекление в пол</span><span>Самарская обл.</span></li>
+        <li tabindex="0" data-img="arka"><img src="img/arka.jpg" alt="Арочное окно в старом фасаде" width="720" height="1280" loading="lazy"><span>Арочные окна в старом доме</span><span>ПВХ по шаблону проёма</span><span>Самара</span></li>
+        <li tabindex="0" data-img="bochka"><img src="img/bochka.jpg" alt="Гнутый стеклопакет для балкона «бочка»" width="1050" height="1400" loading="lazy"><span>Балкон «бочка»</span><span>гнутые стеклопакеты</span><span>Самара</span></li>
+        <li tabindex="0" data-img="peregorodki"><span>Перегородки в цеху</span><span>алюминий и стекло</span><span>Самара</span></li>
+        <li tabindex="0" data-img="ceh"><span>Окна производственного здания</span><span>промышленное остекление</span><span>Самара</span></li>
+        <li tabindex="0" data-img="lodzhiya"><span>Лоджия под ключ</span><span>остекление и отделка</span><span>Самара</span></li>
+        <li tabindex="0" data-img="balkon"><span>Панорамный балкон</span><span>от пола до потолка</span><span>Самара</span></li>
+        <li tabindex="0" data-img="terrasa"><span>Выход на террасу</span><span>раздвижная дверь</span><span>Самарская обл.</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <aside class="photo" aria-label="Фото с объектов">
+    <img class="on" src="img/dom.jpg" alt="Дом из бруса с остеклённой верандой" width="1400" height="1050">
+    <img src="img/balkon2.jpg" alt="Панорамное остекление балкона" width="960" height="1280">
+    <img src="img/lodzhiya2.jpg" alt="Лоджия после остекления и отделки" width="960" height="1280">
+    <img src="img/veranda.jpg" alt="Веранда дома из бруса" width="1050" height="1400">
+    <span class="cap" id="cap">Остекление веранды, Самарская область</span>
+  </aside>
+</div>
+
+<section class="fields" id="biz" aria-label="Для дома и для предприятий">
+  <div class="field f-biz rv">
+    <h2>Для предприятий</h2>
+    <p class="who">Цеха, котельные, склады, офисы и госучреждения.</p>
+    <p class="what">Легкосбрасываемые конструкции по ГОСТ Р 56288 с расчётом площади и проектом, перегородки и витражи. Работаем с НДС, ведём шефмонтаж.</p>
+    <div class="bottom"><span class="big num">7 350 ₽<small>за м², с НДС</small></span><a class="btn" href="https://wa.me/79033011165">Запросить КП</a></div>
+  </div>
+  <div class="field f-home rv">
+    <h2>Для квартиры и дома</h2>
+    <p class="who">Окна, балконы и лоджии в Самаре и области, загородные дома и дачи.</p>
+    <p class="what">Замер бесплатно, своё изготовление за 4 дня. Доставка, подъём, демонтаж, откосы, подоконник, отлив и москитная сетка уже в цене. Есть рассрочка.</p>
+    <div class="bottom"><span class="big num">17 000 ₽<small>окно под ключ</small></span><a class="btn wa" href="https://wa.me/79033011165">Записаться на замер</a></div>
+  </div>
+</section>
+
+<section class="proof" aria-labelledby="h-proof">
+  <h2 class="rv" id="h-proof">Кому делали</h2>
+  <div class="cols rv">
+    <p><span>Госзаказчики</span><span>ГБУЗ СГКБ № 1 им. Н. И. Пирогова</span><span>Самарский политех</span><span>МАУ «Школьник»</span><span>УФСИН по Самарской области</span><span>20 контрактов в ЕИС</span></p>
+    <p><span>Профили</span><span>Rehau</span><span>KBE</span><span>Nordprof</span><span>Exprof</span></p>
+    <p><span>Фурнитура</span><span>Roto</span><span>Siegenia</span><span>Vorne</span></p>
+  </div>
+</section>
+
+<section class="trip" aria-labelledby="h-trip">
+  <div class="intro rv"><h2 id="h-trip">Как мы работаем</h2><p>Замер бесплатный, окна делаем сами в Самаре.</p></div>
+  <div class="slip rv">
+    <h3>Заявка и замер</h3>
+    <div class="row"><span>Звонок или WhatsApp</span><i class="dots"></i><span>напрямую нам</span></div>
+    <div class="row"><span>Замер на объекте</span><i class="dots"></i><span>бесплатно</span></div>
+    <h3>Расчёт и договор</h3>
+    <div class="row"><span>Рассрочка</span><i class="dots"></i><span>по желанию</span></div>
+    <h3>Производство</h3>
+    <div class="row"><span>Изготовление в Самаре</span><i class="dots"></i><span>4 дня</span></div>
+    <h3>Монтаж</h3>
+    <div class="row"><span>Доставка и подъём</span><i class="dots"></i><span>в цене</span></div>
+    <div class="row"><span>Демонтаж и монтаж</span><i class="dots"></i><span>в цене</span></div>
+    <div class="total"><span>Окна под ключ</span><span>от 17 000 ₽</span></div>
+  </div>
+</section>
+
+<section class="letter" aria-label="Отзыв">
+  <div class="text rv">
+    <p class="open">Обзванивал много фирм — здесь оказалась самая низкая цена.</p>
+    <p>Окно привезли через 4 дня и на следующий день установили. Всё прекрасно, быстро, красиво, и теперь тепло! Огромное спасибо.</p>
+    <p class="sign"><b>Дмитрий Тихонов</b>отзыв в 2ГИС, 23 сентября 2021</p>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="h-faq">
+  <div class="q">
+    <h2 class="rv" id="h-faq">Частые вопросы</h2>
+    <div class="facts2 rv"><p>Салон: Гагарина, 69, магазин «Бульдорс»</p><p>Производство: Товарная, 7е, офис 9</p><p><mark class="zag">часы работы уточняются</mark></p></div>
+    <details class="rv"><summary>Сколько стоит замер?</summary><p>Замер бесплатный.</p></details>
+    <details class="rv"><summary>Сколько ждать окна?</summary><p>Изготовление — 4 дня, дату монтажа назначаем при договоре.</p></details>
+    <details class="rv"><summary>Можно в рассрочку?</summary><p>Да, рассрочка есть. Условия назовём при расчёте.</p></details>
+    <details class="rv"><summary>Какая гарантия?</summary><p><mark class="zag">10 лет на продукцию (так на нынешней странице балконов) — подтвердите</mark></p></details>
+    <details class="rv"><summary>Работаете с юрлицами и с НДС?</summary><p>Да: ЛСК по ГОСТ, перегородки, витражи. Есть опыт госзаказов.</p></details>
+    <details class="rv"><summary>Окно продувает. Что делать?</summary><p>Регулировка створки 300 ₽, замена уплотнителя от 80 ₽ за метр.</p></details>
+    <div class="go rv"><a class="btn wa" href="https://wa.me/79033011165">Записаться на замер</a><a href="tel:+79033011165">или позвонить</a></div>
+  </div>
+  <div class="pics rv">
+    <img class="tall" src="img/arka3.jpg" alt="Арочное окно, вид изнутри" width="720" height="1280" loading="lazy">
+    <img class="sq" src="img/lodzhiya.jpg" alt="Отделка лоджии" width="960" height="1280" loading="lazy">
+  </div>
+</section>
+
+<section class="addr" id="kontakty" aria-label="Контакты">
+ <ul>
+  <li><div class="rv">Фабрикант-С<span class="sm">ООО «ФАБРИКАНТ-С»</span></div></li>
+  <li><a class="rv" href="https://2gis.ru/samara/firm/70000001043477480">Гагарина, 69</a></li>
+  <li><div class="rv">Самара</div></li>
+  <li><div class="rv"><mark class="zag">часы работы уточняются</mark></div></li>
+  <li><a class="rv num" href="tel:+79033011165">+7 903 301-11-65</a></li>
+  <li><a class="hi wa rv" href="https://wa.me/79033011165">Напишите <span class="arrow" aria-hidden="true">→</span></a></li>
+ </ul>
+</section>
+
+<footer class="foot">
+  <span>Окна и балконы в Самаре</span>
+  <nav aria-label="Внизу"><a href="#ceny">Цены</a><a href="#raboty">Работы</a><a href="#biz">Предприятиям</a><a href="#kontakty">Контакты</a></nav>
+  <span class="r">© 2026 ООО «ФАБРИКАНТ-С», ИНН 6312152264 · фото с наших объектов</span>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var T=[
+    {n:'Окно 700 × 1400',p:'17 000 ₽',w:[700],h:1400,k:'одностворчатое'},
+    {n:'Окно 1300 × 1400',p:'23 000 ₽',w:[650,650],h:1400,k:'двустворчатое'},
+    {n:'Окно 2100 × 1400',p:'28 000 ₽',w:[700,700,700],h:1400,k:'трёхстворчатое'},
+    {n:'Балконный блок',p:'33 000 ₽',w:[700,1300],h:2100,k:'балконный блок',door:true}
+  ];
+  var NS='http://www.w3.org/2000/svg', svg=document.getElementById('draw');
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e}
+  function txt(x,y,s,rot){var t=el('text',{x:x,y:y,'font-size':20,'font-family':'Literata,serif','text-anchor':'middle',fill:'#0a0a0a'});if(rot)t.setAttribute('transform','rotate(-90 '+x+' '+y+')');t.textContent=s;return t}
+  function draw(i){
+    var d=T[i], W=d.w.reduce(function(a,b){return a+b},0), H=d.h, s=Math.min(400/W,420/H), x0=300-W*s/2+20, y0=110;
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    var g=el('g',{fill:'#e8e7e4',stroke:'#0a0a0a','stroke-width':6});svg.appendChild(g);
+    var x=x0;
+    d.w.forEach(function(w,j){
+      var h=(d.door&&j===1)?1400:H, y=(d.door&&j===1)?y0:y0, ww=w*s, hh=h*s;
+      g.appendChild(el('rect',{x:x,y:y,width:ww,height:hh}));
+      g.appendChild(el('rect',{x:x+12,y:y+12,width:ww-24,height:hh-24,fill:'#d3cec6','stroke-width':3}));
+      var opens=(d.w.length===1)||(j===d.w.length-1)||(d.door&&j===0);
+      if(opens){var p=el('polyline',{points:(x+12)+','+(y+12)+' '+(x+ww-12)+','+(y+hh/2)+' '+(x+12)+','+(y+hh-12),fill:'none','stroke-width':2,'stroke-dasharray':'8 6'});g.appendChild(p);
+        g.appendChild(el('polyline',{points:(x+12)+','+(y+hh-12)+' '+(x+ww/2)+','+(y+12)+' '+(x+ww-12)+','+(y+hh-12),fill:'none','stroke-width':2,'stroke-dasharray':'8 6'}));}
+      var dy=y0+H*s+34; svg.appendChild(el('line',{x1:x,y1:dy,x2:x+ww,y2:dy,stroke:'#0a0a0a','stroke-width':2}));
+      svg.appendChild(el('line',{x1:x,y1:dy-9,x2:x,y2:dy+9,stroke:'#0a0a0a','stroke-width':2}));svg.appendChild(el('line',{x1:x+ww,y1:dy-9,x2:x+ww,y2:dy+9,stroke:'#0a0a0a','stroke-width':2}));
+      svg.appendChild(txt(x+ww/2,dy+28,String(w)));
+      x+=ww;
+    });
+    var lx=x0-34; svg.appendChild(el('line',{x1:lx,y1:y0,x2:lx,y2:y0+H*s,stroke:'#0a0a0a','stroke-width':2}));
+    svg.appendChild(el('line',{x1:lx-9,y1:y0,x2:lx+9,y2:y0,stroke:'#0a0a0a','stroke-width':2}));svg.appendChild(el('line',{x1:lx-9,y1:y0+H*s,x2:lx+9,y2:y0+H*s,stroke:'#0a0a0a','stroke-width':2}));
+    svg.appendChild(txt(lx-14,y0+H*s/2,String(H),true));
+    document.getElementById('o-name').textContent=d.n;
+    document.getElementById('o-price').textContent=d.p;
+    var m='Здравствуйте! Хочу '+d.k+' окно под ключ за '+d.p+' ('+d.n.replace('Окно ','')+'). Запишите на бесплатный замер.';
+    document.getElementById('o-wa').href='https://wa.me/79033011165?text='+encodeURIComponent(m);
+    document.querySelectorAll('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.t==i?'true':'false')});
+  }
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){draw(+b.dataset.t)})});
+  draw(1);
+
+  // неподвижное фото: меняется по разделам и по строкам ведомости
+  var imgs=[].slice.call(document.querySelectorAll('.photo img')), cap=document.getElementById('cap');
+  var caps=['Остекление веранды, Самарская область','Панорамный балкон, Самара','Лоджия после отделки, Самара','Наши объекты'];
+  function show(i,src,c){if(src){imgs[3].src='img/'+src+'.jpg';i=3}imgs.forEach(function(im,j){im.classList.toggle('on',j===i)});cap.textContent=c||caps[i]}
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=+e.target.dataset.photo;if(i===3){var c=document.querySelector('.ledger li.cur');show(3,c.dataset.img,c.children[c.children.length-3].textContent)}else show(i)}})},{rootMargin:'-45% 0px -45% 0px'});
+    document.querySelectorAll('[data-photo]').forEach(function(s){so.observe(s)});
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var kids=e.target.parentElement.querySelectorAll(':scope > .rv'),k=[].indexOf.call(kids,e.target);e.target.style.transitionDelay=(reduce?0:Math.max(0,k)*70)+'ms';e.target.classList.add('in');ro.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.rv').forEach(function(r){ro.observe(r)});
+  } else document.querySelectorAll('.rv').forEach(function(r){r.classList.add('in')});
+  document.querySelectorAll('.ledger li').forEach(function(li){
+    function on(){document.querySelectorAll('.ledger li').forEach(function(x){x.classList.toggle('cur',x===li)});show(3,li.dataset.img,li.querySelector('span').textContent)}
+    li.addEventListener('mouseenter',on);li.addEventListener('focus',on);li.addEventListener('click',on);
+  });
+})();
+</script>
+</body>
+</html>
