@@ -69,7 +69,7 @@ ul,ol{padding:0;list-style:none}
 @keyframes drift{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.1) translate3d(-1.5%,-1%,0)}}
 .hero__top{position:absolute;top:20px;right:var(--m);left:calc(47vw + var(--m));display:flex;justify-content:flex-end}
 .hero__body{position:absolute;left:calc(47vw + 4vw);right:var(--m);top:22%;max-width:620px}
-.hero h1{font:500 var(--step-lead)/1.2 var(--text);letter-spacing:-.01em;color:var(--paper);max-width:22ch}
+.hero h1{font:500 var(--step-lead)/1.2 var(--text);letter-spacing:-.01em;color:var(--paper);max-width:30ch;text-wrap:balance}
 .hero__price{font-size:var(--step-head);font-weight:500;letter-spacing:-.03em;line-height:1.02;margin-top:.35em}
 .hero__price b{font-weight:500;white-space:nowrap}
 .hero__txt{margin-top:24px;max-width:40ch;color:#d6d9df}
