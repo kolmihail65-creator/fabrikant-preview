@@ -1,0 +1,21 @@
+.reader{padding-block:26px 78px;color:#142f45}
+.reader .crumbs{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.88rem;margin-bottom:32px;color:#476275}
+.reader .crumbs a,.reading-link{color:#006f78}
+.reader h1{font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.04;letter-spacing:-.05em;max-width:19ch;margin:12px 0 20px}
+.reader .eyebrow{font-weight:700;color:#006f78;font-size:.86rem}
+.reader .deck{font-size:clamp(1.12rem,2vw,1.45rem);max-width:62ch;line-height:1.5;margin:0 0 28px}
+.service-lead{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:40px;padding:34px;background:#e5f3ef;border-radius:20px}
+.service-lead img{width:100%;height:clamp(220px,27vw,350px);object-fit:cover;border-radius:12px}
+.reader-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(230px,1fr);gap:clamp(26px,7vw,100px);margin-top:42px}
+.reader-grid h2,.guide-list h2{line-height:1.15;letter-spacing:-.035em;font-size:clamp(1.45rem,2.4vw,2.05rem);margin:0 0 12px}
+.reader-grid p,.guide-list p{line-height:1.65;margin:0 0 20px}
+.reader-grid article section{padding-block:0 24px}
+.reader-grid aside{background:#f4f7f6;border-radius:14px;padding:26px;align-self:start}
+.reading-link{display:block;font-weight:650;padding:14px 0;border-top:1px solid #cbd9d7;text-decoration:none}
+.reading-link span{float:right}
+.guide-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.guide-list>a{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#f4f7f6;padding:25px;border:1px solid #dae5e3;border-radius:16px}
+.guide-list>a:hover,.guide-list>a:focus-visible{background:#e5f3ef}
+.guide-list strong{margin-top:auto;color:#006f78}
+@media(max-width:850px){.guide-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.service-lead,.reader-grid,.guide-list{grid-template-columns:1fr}.service-lead{gap:20px;padding:20px}.reader{padding-block:20px 46px}.reader .crumbs{margin-bottom:20px}.reader-grid{margin-top:28px}.guide-list{gap:12px}}
